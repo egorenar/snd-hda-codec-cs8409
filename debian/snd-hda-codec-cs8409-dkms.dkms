@@ -1,0 +1,7 @@
+PACKAGE_NAME="snd-hda-codec-cs8409"
+PACKAGE_VERSION="#MODULE_VERSION#"
+BUILT_MODULE_NAME[0]="snd-hda-codec-cs8409"
+DEST_MODULE_LOCATION[0]="/updates"
+AUTOINSTALL="yes"
+CLEAN="make -C ${dkms_tree}/${PACKAGE_NAME}/${PACKAGE_VERSION}/build KVER=${kernelver} clean"
+MAKE="make -C ${dkms_tree}/${PACKAGE_NAME}/${PACKAGE_VERSION}/build KVER=${kernelver}"
